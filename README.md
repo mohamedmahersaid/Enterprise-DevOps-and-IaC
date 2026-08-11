@@ -1,2 +1,56 @@
-# Enterprise-DevOps-and-IaC
-Enterprise delivery engineering with Terraform, Bicep, Git, CI/CD, GitOps, configuration management, and platform engineering.
+# DevOps & IaC
+
+Infrastructure as Code and delivery engineering: Terraform state and module design, Bicep for Azure-native IaC, Git branching and CI/CD pipeline architecture, and GitOps with containers for progressive, auditable deployment.
+
+![Leaves](https://img.shields.io/badge/leaves-30-1f6feb) ![Coverage](https://img.shields.io/badge/catalog%20coverage-100%25-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue)
+
+> [!CAUTION]
+> Commands, scripts, labs, and architecture patterns must be validated against current vendor documentation, product versions, licensing, permissions, security policy, and rollback requirements before production use.
+
+## What every leaf includes
+
+- Detailed explanation and architectural context
+- Mermaid architecture or workflow diagram
+- Commands and reusable automation scripts
+- Hands-on lab with explicit validation evidence
+- Operational automation and production considerations
+- Troubleshooting scenarios and resolutions
+- Interview questions with evidence-based answers
+- Certification alignment, references, and further-study query
+
+## Curriculum map
+
+| Tree | Branches | Leaves |
+| --- | ---: | ---: |
+| [Infrastructure as Code](docs/dv-iac/README.md) | 2 | 4 |
+| [CI/CD & GitOps](docs/dv-delivery/README.md) | 2 | 4 |
+| [Delivery Engineering](docs/dv-delivery-engineering/README.md) | 2 | 4 |
+| [Infrastructure as Code Engineering](docs/dv-tree-iacengineering/README.md) | 2 | 5 |
+| [CI/CD Engineering Depth](docs/dv-tree-cicddepth/README.md) | 2 | 5 |
+| [Configuration Management at Fleet Scale](docs/dv-tree-cfgdelivery/README.md) | 1 | 3 |
+| [Delivery Performance and Environments](docs/dv-tree-deliveryperf/README.md) | 1 | 3 |
+| [Internal Developer Platform Engineering](docs/dv-tree-idpdepth/README.md) | 1 | 2 |
+
+**Total:** 8 trees · 13 branches · 30 leaves
+
+**Level distribution:** Advanced: 20 · Enterprise: 2 · Expert: 3 · Intermediate: 5
+
+Browse the complete [leaf catalog](CATALOG.md) or start with the first tree above.
+
+## How to use this repository
+
+1. Select a tree based on the operational outcome you need.
+2. Read prerequisites and scope before executing commands.
+3. Reproduce the lab in an isolated environment.
+4. Capture the stated validation evidence.
+5. Adapt automation only after review, testing, and rollback planning.
+
+## Coverage statement
+
+Catalog coverage is 100%: all 30 authoritative leaves are present. Coverage indicates documentation completeness, not universal production validation. Product behavior changes across releases and environments.
+
+## Contributing and security
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Do not place real credentials, customer data, internal hostnames, or assessment output in issues or pull requests; follow [SECURITY.md](SECURITY.md) for sensitive reports.
+
+Licensed under the [MIT License](LICENSE). Maintained by [@mohamedmahersaid](https://github.com/mohamedmahersaid).
