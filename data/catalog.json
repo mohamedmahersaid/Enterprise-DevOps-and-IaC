@@ -1,0 +1,257 @@
+{
+  "forestId": "dv-devops-iac",
+  "name": "DevOps & IaC",
+  "description": "Infrastructure as Code and delivery engineering: Terraform state and module design, Bicep for Azure-native IaC, Git branching and CI/CD pipeline architecture, and GitOps with containers for progressive, auditable deployment.",
+  "repository": "Enterprise-DevOps-and-IaC",
+  "treeCount": 8,
+  "branchCount": 13,
+  "expectedLeafCount": 30,
+  "levelCounts": {
+    "Advanced": 20,
+    "Enterprise": 2,
+    "Expert": 3,
+    "Intermediate": 5
+  },
+  "leaves": [
+    {
+      "id": "dv-tf-state",
+      "name": "Terraform State & Backends",
+      "level": "Advanced",
+      "tree": "Infrastructure as Code",
+      "branch": "Terraform",
+      "path": "docs/dv-iac/dv-terraform/dv-tf-state.md"
+    },
+    {
+      "id": "dv-tf-modules",
+      "name": "Terraform Modules & Enterprise Patterns",
+      "level": "Enterprise",
+      "tree": "Infrastructure as Code",
+      "branch": "Terraform",
+      "path": "docs/dv-iac/dv-terraform/dv-tf-modules.md"
+    },
+    {
+      "id": "dv-bicep-fundamentals",
+      "name": "Bicep Language & Deployment Model",
+      "level": "Intermediate",
+      "tree": "Infrastructure as Code",
+      "branch": "Bicep & Azure-Native IaC",
+      "path": "docs/dv-iac/dv-bicep/dv-bicep-fundamentals.md"
+    },
+    {
+      "id": "dv-bicep-cicd",
+      "name": "Pipeline-Driven Azure Deployments",
+      "level": "Advanced",
+      "tree": "Infrastructure as Code",
+      "branch": "Bicep & Azure-Native IaC",
+      "path": "docs/dv-iac/dv-bicep/dv-bicep-cicd.md"
+    },
+    {
+      "id": "dv-git-branching",
+      "name": "Branching Strategies & Trunk-Based Development",
+      "level": "Intermediate",
+      "tree": "CI/CD & GitOps",
+      "branch": "Git Strategy & Pipeline Architecture",
+      "path": "docs/dv-delivery/dv-git-cicd/dv-git-branching.md"
+    },
+    {
+      "id": "dv-pipeline-design",
+      "name": "CI/CD Pipeline Architecture & Supply-Chain Security",
+      "level": "Enterprise",
+      "tree": "CI/CD & GitOps",
+      "branch": "Git Strategy & Pipeline Architecture",
+      "path": "docs/dv-delivery/dv-git-cicd/dv-pipeline-design.md"
+    },
+    {
+      "id": "dv-docker-k8s",
+      "name": "Docker & Kubernetes Deployment Fundamentals",
+      "level": "Intermediate",
+      "tree": "CI/CD & GitOps",
+      "branch": "Containers & GitOps",
+      "path": "docs/dv-delivery/dv-containers-gitops/dv-docker-k8s.md"
+    },
+    {
+      "id": "dv-gitops-argocd",
+      "name": "GitOps with Argo CD & Flux",
+      "level": "Advanced",
+      "tree": "CI/CD & GitOps",
+      "branch": "Containers & GitOps",
+      "path": "docs/dv-delivery/dv-containers-gitops/dv-gitops-argocd.md"
+    },
+    {
+      "id": "dv-release-strategies",
+      "name": "Release Strategies: Blue/Green, Canary, Feature Flags",
+      "level": "Advanced",
+      "tree": "Delivery Engineering",
+      "branch": "Release Strategies & Pipeline Testing",
+      "path": "docs/dv-delivery-engineering/dv-release-testing/dv-release-strategies.md"
+    },
+    {
+      "id": "dv-pipeline-testing-gates",
+      "name": "Testing in Pipelines: Unit, Integration, Security Gates",
+      "level": "Intermediate",
+      "tree": "Delivery Engineering",
+      "branch": "Release Strategies & Pipeline Testing",
+      "path": "docs/dv-delivery-engineering/dv-release-testing/dv-pipeline-testing-gates.md"
+    },
+    {
+      "id": "dv-artifact-registry-mgmt",
+      "name": "Artifact Registry Management: Container Images, Helm Charts and Packages",
+      "level": "Intermediate",
+      "tree": "Delivery Engineering",
+      "branch": "Artifact Management & Platform Engineering",
+      "path": "docs/dv-delivery-engineering/dv-artifact-platform/dv-artifact-registry-mgmt.md"
+    },
+    {
+      "id": "dv-platform-engineering-portals",
+      "name": "Platform Engineering & Developer Portals",
+      "level": "Advanced",
+      "tree": "Delivery Engineering",
+      "branch": "Artifact Management & Platform Engineering",
+      "path": "docs/dv-delivery-engineering/dv-artifact-platform/dv-platform-engineering-portals.md"
+    },
+    {
+      "id": "dv-tf-module-design",
+      "name": "Terraform Module Design, Composition and Versioning",
+      "level": "Advanced",
+      "tree": "Infrastructure as Code Engineering",
+      "branch": "Module Design and State Evolution",
+      "path": "docs/dv-tree-iacengineering/dv-branch-modulestate/dv-tf-module-design.md"
+    },
+    {
+      "id": "dv-tf-refactor-import",
+      "name": "Terraform State Refactoring and Import: moved Blocks, import and State Surgery",
+      "level": "Expert",
+      "tree": "Infrastructure as Code Engineering",
+      "branch": "Module Design and State Evolution",
+      "path": "docs/dv-tree-iacengineering/dv-branch-modulestate/dv-tf-refactor-import.md"
+    },
+    {
+      "id": "dv-tf-provider-versioning",
+      "name": "Terraform Provider Versioning, Lock Files and Upgrade Strategy",
+      "level": "Advanced",
+      "tree": "Infrastructure as Code Engineering",
+      "branch": "Module Design and State Evolution",
+      "path": "docs/dv-tree-iacengineering/dv-branch-modulestate/dv-tf-provider-versioning.md"
+    },
+    {
+      "id": "dv-iac-testing-policy",
+      "name": "Infrastructure as Code Testing and Policy as Code: Validation, Plan Gates and Compliance",
+      "level": "Advanced",
+      "tree": "Infrastructure as Code Engineering",
+      "branch": "IaC Testing, Policy and Blast Radius",
+      "path": "docs/dv-tree-iacengineering/dv-branch-iacquality/dv-iac-testing-policy.md"
+    },
+    {
+      "id": "dv-iac-blast-radius",
+      "name": "Infrastructure as Code Blast Radius: State Splitting, Environments and Run Isolation",
+      "level": "Advanced",
+      "tree": "Infrastructure as Code Engineering",
+      "branch": "IaC Testing, Policy and Blast Radius",
+      "path": "docs/dv-tree-iacengineering/dv-branch-iacquality/dv-iac-blast-radius.md"
+    },
+    {
+      "id": "dv-cicd-runner-architecture",
+      "name": "CI/CD Runner Architecture: Ephemeral GitHub Actions Runners, Isolation and Compromise Paths",
+      "level": "Expert",
+      "tree": "CI/CD Engineering Depth",
+      "branch": "Runner Security and Software Supply Chain",
+      "path": "docs/dv-tree-cicddepth/dv-branch-runnersupply/dv-cicd-runner-architecture.md"
+    },
+    {
+      "id": "dv-cicd-oidc-secrets",
+      "name": "CI/CD Secrets and OIDC Federation: Eliminating Long-Lived Cloud Credentials in GitHub Actions and GitLab",
+      "level": "Advanced",
+      "tree": "CI/CD Engineering Depth",
+      "branch": "Runner Security and Software Supply Chain",
+      "path": "docs/dv-tree-cicddepth/dv-branch-runnersupply/dv-cicd-oidc-secrets.md"
+    },
+    {
+      "id": "dv-cicd-supply-chain",
+      "name": "Software Supply Chain Integrity in CI/CD: Provenance, SLSA, SBOM and Dependency Confusion",
+      "level": "Expert",
+      "tree": "CI/CD Engineering Depth",
+      "branch": "Runner Security and Software Supply Chain",
+      "path": "docs/dv-tree-cicddepth/dv-branch-runnersupply/dv-cicd-supply-chain.md"
+    },
+    {
+      "id": "dv-cicd-build-caching",
+      "name": "CI/CD Build Caching and Monorepo Delivery: Path Filtering, Artifact Reuse and Reproducibility",
+      "level": "Advanced",
+      "tree": "CI/CD Engineering Depth",
+      "branch": "Build Efficiency and Delivery Control",
+      "path": "docs/dv-tree-cicddepth/dv-branch-deliverycontrol/dv-cicd-build-caching.md"
+    },
+    {
+      "id": "dv-cicd-deployment-gates",
+      "name": "CI/CD Deployment Gates and Environments: Approvals, Auditability and Rollback Readiness",
+      "level": "Advanced",
+      "tree": "CI/CD Engineering Depth",
+      "branch": "Build Efficiency and Delivery Control",
+      "path": "docs/dv-tree-cicddepth/dv-branch-deliverycontrol/dv-cicd-deployment-gates.md"
+    },
+    {
+      "id": "dv-ansible-playbook-architecture",
+      "name": "Ansible Playbook Architecture at Scale: Roles, Collections and Inventory Design",
+      "level": "Advanced",
+      "tree": "Configuration Management at Fleet Scale",
+      "branch": "Ansible and Fleet Configuration",
+      "path": "docs/dv-tree-cfgdelivery/dv-branch-ansiblefleet/dv-ansible-playbook-architecture.md"
+    },
+    {
+      "id": "dv-ansible-execution-scale",
+      "name": "Ansible Execution Model and Fleet Performance: Fact Gathering, Forks and Strategies",
+      "level": "Advanced",
+      "tree": "Configuration Management at Fleet Scale",
+      "branch": "Ansible and Fleet Configuration",
+      "path": "docs/dv-tree-cfgdelivery/dv-branch-ansiblefleet/dv-ansible-execution-scale.md"
+    },
+    {
+      "id": "dv-config-drift",
+      "name": "Configuration Drift Detection and Remediation Across Fleets",
+      "level": "Advanced",
+      "tree": "Configuration Management at Fleet Scale",
+      "branch": "Ansible and Fleet Configuration",
+      "path": "docs/dv-tree-cfgdelivery/dv-branch-ansiblefleet/dv-config-drift.md"
+    },
+    {
+      "id": "dv-dora-metrics",
+      "name": "DORA Delivery Metrics: Lead Time, Deployment Frequency, MTTR and Change Failure Rate",
+      "level": "Advanced",
+      "tree": "Delivery Performance and Environments",
+      "branch": "Delivery Metrics, Environments and Feature Control",
+      "path": "docs/dv-tree-deliveryperf/dv-branch-metricsenv/dv-dora-metrics.md"
+    },
+    {
+      "id": "dv-preview-environments",
+      "name": "Ephemeral Preview Environments: Per-Branch Provisioning, Data Seeding and Teardown",
+      "level": "Advanced",
+      "tree": "Delivery Performance and Environments",
+      "branch": "Delivery Metrics, Environments and Feature Control",
+      "path": "docs/dv-tree-deliveryperf/dv-branch-metricsenv/dv-preview-environments.md"
+    },
+    {
+      "id": "dv-feature-flags",
+      "name": "Feature Flag Engineering: Decoupling Release from Deploy, Flag Debt and Kill Switches",
+      "level": "Advanced",
+      "tree": "Delivery Performance and Environments",
+      "branch": "Delivery Metrics, Environments and Feature Control",
+      "path": "docs/dv-tree-deliveryperf/dv-branch-metricsenv/dv-feature-flags.md"
+    },
+    {
+      "id": "dv-idp-golden-paths",
+      "name": "Developer Golden Paths: Self-Service Provisioning and Paved Roads",
+      "level": "Advanced",
+      "tree": "Internal Developer Platform Engineering",
+      "branch": "Golden Paths, Catalogue and Operating Model",
+      "path": "docs/dv-tree-idpdepth/dv-branch-goldenpaths/dv-idp-golden-paths.md"
+    },
+    {
+      "id": "dv-backstage-catalog",
+      "name": "Backstage Software Catalogue and Service Ownership: Components, Metadata and Decay",
+      "level": "Advanced",
+      "tree": "Internal Developer Platform Engineering",
+      "branch": "Golden Paths, Catalogue and Operating Model",
+      "path": "docs/dv-tree-idpdepth/dv-branch-goldenpaths/dv-backstage-catalog.md"
+    }
+  ]
+}
